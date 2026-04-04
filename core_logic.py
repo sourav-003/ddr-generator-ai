@@ -41,7 +41,7 @@ def extract_pdf_content(uploaded_file, prefix="doc", max_images=15):
                 if image.width > 2500 or image.height > 2500:
                     continue
                 
-                image.thumbnail((800, 800), Image.Resampling.LANCZOS)
+                image.thumbnail((1200, 1200), Image.Resampling.LANCZOS)
                 
                 img_name = f"{prefix}_page{page_num+1}_img{img_index}.{base_image['ext']}"
                 extracted_images[img_name] = image
