@@ -80,7 +80,7 @@ def upload_images_to_gemini(all_images):
     return uploaded_gemini_files
 
 def generate_ddr_report(inspection_text, thermal_text, gemini_files):
-    model = genai.GenerativeModel('gemini-2.5-flash')
+   model = genai.GenerativeModel('gemini-3.0-flash')
     
     # Hardware lock the output structure
     response_schema = {
