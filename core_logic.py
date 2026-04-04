@@ -129,7 +129,7 @@ def generate_ddr_report(inspection_text, thermal_text, gemini_files):
     2. CONFLICTING DATA: If information between the Inspection and Thermal reports conflicts, explicitly mention the conflict.
     3. THERMAL SUMMARIZATION: Do not list long tables of temperatures. Summarize the thermal findings.
     4. TRACEABILITY: Distinguish sources (e.g., "Inspection -> visible cracks; Thermal -> moisture detected").
-    5. IMAGES: Map image filenames to observations using the 'Relevant_Image_Filenames' key.
+    5. IMAGES: Map ALL available image filenames for a specific area to the 'Relevant_Image_Filenames' key, even if the image shows an undamaged area. Do not leave the array empty if images for that room exist.
     """
     
     payload = [prompt, "=== INSPECTION ===\n" + inspection_text, "=== THERMAL ===\n" + thermal_text, "=== IMAGES ==="]
