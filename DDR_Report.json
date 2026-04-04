@@ -1,0 +1,155 @@
+{
+    "Property_Issue_Summary": "The property exhibits widespread dampness at the skirting levels across the Hall, Bedrooms, and Kitchen, alongside active seepage in the parking area ceiling. These issues are primarily linked to plumbing defects, compromised tile joints in bathrooms (Flat 103 and 203), and external wall cracks.",
+    "Area_wise_Observations": [
+        {
+            "Area": "Hall",
+            "Observation": "Visible dampness at the skirting level. Thermal scanning indicates moisture presence through significant cold spots.",
+            "Source_Data": "Inspection -> visible dampness at skirting level; Thermal -> moisture detected via temperature differentials (cold spots ~20.1\u00b0C to 23.4\u00b0C).",
+            "Relevant_Image_Filenames": [
+                "Photo 1",
+                "Photo 2",
+                "Photo 3",
+                "Photo 4",
+                "Photo 5",
+                "Photo 6",
+                "Photo 7",
+                "thermal_page1_img3.jpeg",
+                "thermal_page1_img4.jpeg"
+            ]
+        },
+        {
+            "Area": "Common Bedroom",
+            "Observation": "Dampness observed at the skirting level. Thermal imaging confirms moisture ingress in the wall substrate.",
+            "Source_Data": "Inspection -> visible dampness at skirting level; Thermal -> cold spots indicating moisture accumulation.",
+            "Relevant_Image_Filenames": [
+                "Photo 12",
+                "Photo 13",
+                "Photo 14",
+                "thermal_page1_img9.jpeg",
+                "thermal_page1_img10.jpeg"
+            ]
+        },
+        {
+            "Area": "Master Bedroom",
+            "Observation": "Extensive dampness and efflorescence on wall surfaces and skirting levels. External wall cracks and duct issues are noted as contributing factors.",
+            "Source_Data": "Inspection -> visible dampness, efflorescence, and external wall cracks; Thermal -> moisture detected in wall sections.",
+            "Relevant_Image_Filenames": [
+                "Photo 20",
+                "Photo 21",
+                "Photo 22",
+                "Photo 23",
+                "Photo 24",
+                "Photo 25",
+                "Photo 38",
+                "Photo 39",
+                "Photo 40",
+                "Photo 41",
+                "thermal_page1_img15.jpeg",
+                "thermal_page1_img16.jpeg"
+            ]
+        },
+        {
+            "Area": "Kitchen",
+            "Observation": "Dampness at the skirting level, likely influenced by the adjacent Master Bedroom bathroom.",
+            "Source_Data": "Inspection -> visible dampness at skirting level; Thermal -> moisture detected.",
+            "Relevant_Image_Filenames": [
+                "Photo 31",
+                "Photo 32",
+                "thermal_page1_img21.jpeg",
+                "thermal_page1_img22.jpeg"
+            ]
+        },
+        {
+            "Area": "Common Bathroom",
+            "Observation": "Hollowness in floor tiles, gaps in tile joints, and issues with the Nahani trap and concealed plumbing. Ceiling dampness is also present.",
+            "Source_Data": "Inspection -> visible tile joint gaps, blackish dirt, and plumbing issues; Thermal -> moisture detected in ceiling and walls.",
+            "Relevant_Image_Filenames": [
+                "Photo 8",
+                "Photo 9",
+                "Photo 10",
+                "Photo 11",
+                "Photo 15",
+                "Photo 16",
+                "Photo 17",
+                "Photo 18",
+                "Photo 19",
+                "Photo 53",
+                "Photo 54",
+                "Photo 55",
+                "Photo 56",
+                "Photo 57",
+                "Photo 58",
+                "thermal_page1_img27.jpeg",
+                "thermal_page1_img28.jpeg"
+            ]
+        },
+        {
+            "Area": "Master Bedroom Bathroom",
+            "Observation": "Hollowness in floor tiles and open tile joints observed.",
+            "Source_Data": "Inspection -> visible tile joint gaps and hollowness.",
+            "Relevant_Image_Filenames": [
+                "Photo 26",
+                "Photo 27",
+                "Photo 28",
+                "Photo 29",
+                "Photo 30",
+                "Photo 33",
+                "Photo 34",
+                "Photo 35",
+                "Photo 36",
+                "Photo 37",
+                "thermal_page1_img33.jpeg",
+                "thermal_page1_img34.jpeg"
+            ]
+        },
+        {
+            "Area": "External Wall",
+            "Observation": "Moderate cracks on the external surface with evidence of algae, fungus, and moss growth.",
+            "Source_Data": "Inspection -> visible cracks and vegetation growth.",
+            "Relevant_Image_Filenames": [
+                "Photo 42",
+                "Photo 43",
+                "Photo 44",
+                "Photo 45",
+                "Photo 46",
+                "Photo 47",
+                "Photo 48"
+            ]
+        },
+        {
+            "Area": "Parking Area",
+            "Observation": "Active seepage on the ceiling directly below Flat No. 103.",
+            "Source_Data": "Inspection -> visible seepage on the parking ceiling.",
+            "Relevant_Image_Filenames": [
+                "Photo 49",
+                "Photo 50",
+                "Photo 51",
+                "Photo 52"
+            ]
+        },
+        {
+            "Area": "Flat No. 203 (Upper Floor)",
+            "Observation": "Open tile joints and outlet leakage in the bathroom, causing dampness in the ceiling of Flat 103 below.",
+            "Source_Data": "Inspection -> visible gaps in tile joints and outlet leakage.",
+            "Relevant_Image_Filenames": [
+                "Photo 59",
+                "Photo 60",
+                "Photo 61",
+                "Photo 62",
+                "Photo 63",
+                "Photo 64"
+            ]
+        }
+    ],
+    "Probable_Root_Cause": "The primary causes include concealed plumbing leaks, damaged Nahani traps/brickbat coba, and open tile joints in the bathrooms of Flat 103 and 203. Additionally, moderate external wall cracks and duct issues are facilitating water ingress into the Master Bedroom.",
+    "Severity_Assessment": "Moderate to High due to active seepage in the parking area and widespread internal dampness affecting multiple rooms.",
+    "Recommended_Actions": [
+        "Repair concealed plumbing and loose joints in all bathrooms.",
+        "Perform pressure grouting in bathroom floor areas to address brickbat coba damage.",
+        "Seal all tile joints and gaps around Nahani traps using high-quality epoxy grout.",
+        "Repair external wall cracks and address duct issues to prevent further ingress.",
+        "Coordinate with Flat 203 to repair their bathroom outlet leakage and tile joints."
+    ],
+    "Additional_Notes": "Thermal scanning consistently showed cold spots (approx. 5\u00b0C lower than hotspots), confirming active moisture presence in areas where visual dampness was noted.",
+    "Missing_or_Unclear_Information": "Paint manufacturer and specific window sealant conditions are Not Available. Condition of rust marks and reinforcement in RCC members is Not Available."
+}
